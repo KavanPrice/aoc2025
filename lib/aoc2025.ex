@@ -1,19 +1,11 @@
 defmodule Aoc2025 do
   @moduledoc """
-  Documentation for `Aoc2025`.
+  Common functions for Advent of Code 2025.
   """
 
-  @doc """
-  Hello world.
-
-  ## Examples
-
-      iex> Aoc2025.hello()
-      :world
-
-
-  """
-  def hello do
-    :world
+  def read_lines(file_path) do
+    File.read!(file_path)
+    |> String.replace("\r\n", "\n")
+    |> String.split("\n", trim: true)
   end
 end
